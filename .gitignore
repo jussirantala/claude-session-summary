@@ -1,0 +1,20 @@
+# Everything under .claude/ is personal/local state (settings.local.json,
+# per-developer commands, worktree scratch) EXCEPT the shared project settings.
+.claude/*
+!.claude/settings.json
+
+# Dependencies and build output.
+node_modules/
+dist/
+
+# Local secrets and environment files.
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor files.
+.DS_Store
+.vscode/
+.idea/
+*.log

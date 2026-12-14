@@ -1,0 +1,14 @@
+#!/bin/sh
+# Runs the Verify checks from AGENTS.md before each commit.
+# Enable once per clone: git config core.hooksPath .githooks
+set -e
+
+run() {
+  echo "pre-commit: $*"
+  "$@" >/dev/null 2>&1 || { echo "pre-commit: failed: $*" >&2; "$@" >&2 || true; exit 1; }
+}
+
+run claude plugin test .
+run claude plugin validate .claude-plugin/plugin.json
+run claude plugin validate .claude-plugin/marketplace.json
+run npm test

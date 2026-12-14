@@ -1,0 +1,24 @@
+{
+  "name": "session-summary",
+  "version": "0.4.0",
+  "description": "After a pause in turns, summarises the whole session in a pane beside the chat and checks each status claim",
+  "author": {
+    "name": "Jussi Rantala",
+    "url": "https://github.com/jussirantala"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Summarise after each turn",
+      "description": "Off: no model calls at all; the pane keeps the last summary",
+      "default": true
+    },
+    "model": {
+      "type": "string",
+      "title": "Model",
+      "description": "The model for the summary and fact-check calls. Empty or not a model name: haiku.",
+      "default": "haiku"
+    }
+  }
+}

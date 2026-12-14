@@ -1,0 +1,13 @@
+{
+  "name": "claude-session-summary",
+  "owner": {
+    "name": "Jussi Rantala"
+  },
+  "description": "A session summary pane beside the Claude Code chat, with fact-checked status claims",
+  "plugins": [
+    {
+      "name": "session-summary",
+      "source": "./"
+    }
+  ]
+}

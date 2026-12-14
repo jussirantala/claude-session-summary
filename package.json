@@ -1,0 +1,12 @@
+{
+  "name": "session-summary",
+  "private": true,
+  "description": "Session summary pane for Claude Code; package.json only holds the test scripts.",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:mod": "claude plugin test ."
+  }
+}
