@@ -4,3 +4,5 @@ import is used instead of a symlink because git writes symlinks out as
 plain text files on most Windows checkouts. -->
 
 @AGENTS.md
+
+Use Conventional Commits.

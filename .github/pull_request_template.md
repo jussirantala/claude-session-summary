@@ -11,3 +11,9 @@
 ### Testing
 
 - How you checked it: the Verify commands in AGENTS.md, plus what you tried in a live session (or "tests only")
+
+### Checklist
+
+- [ ] Title follows Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:` ...)
+- [ ] Verify commands pass and the change is tested
+- [ ] README/AGENTS.md updated if behaviour or layout changed

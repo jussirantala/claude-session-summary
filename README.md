@@ -1,5 +1,7 @@
 # claude-session-summary
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow)](https://buymeacoffee.com/jussi)
+
 A Claude Code mod: a **Session summary** pane beside the chat (black background) that summarises the whole session: Recently (by topic), Open, Retro, Glossary.
 
 ## When it runs
@@ -47,3 +49,20 @@ claude plugin install session-summary@claude-session-summary
 claude plugin validate ./claude-session-summary
 claude plugin test ./claude-session-summary
 ```
+
+Requires Node.js 20.19 or newer (for the tests) and a Claude Code version with plugin support (`claude plugin`).
+
+## Uninstall
+
+```sh
+claude plugin uninstall session-summary@claude-session-summary
+claude plugin marketplace remove claude-session-summary
+```
+
+## Contributing
+
+Issues and PRs are welcome. Open PRs against `main` with a [Conventional Commits](https://www.conventionalcommits.org/) title (`feat:`, `fix:`, `docs:`, `chore:`); `main` only takes changes through PRs. Run the checks in [AGENTS.md](AGENTS.md) first, or enable the pre-commit hook with `git config core.hooksPath .githooks`.
+
+## Support
+
+If this is useful to you, you can support it through the Sponsor button on GitHub or [Buy Me a Coffee](https://buymeacoffee.com/jussi).

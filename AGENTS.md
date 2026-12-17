@@ -26,3 +26,5 @@ npm test
 - Every text sent to or returned from a model goes through `redact`.
 - Every guard or fix gets a test that fails without it; tests advance the mock clock, never sleep.
 - PR titles follow Conventional Commits (checked by `pr-lint.yml`).
+- Commits and PR titles use Conventional Commits, e.g. `feat: show claim count in Open`, `fix: drop stale check results`, `docs: explain cost`, `chore: bump action pins`.
+- Work on a branch and open a PR to `main`; never push directly to `main` (a ruleset enforces it).
